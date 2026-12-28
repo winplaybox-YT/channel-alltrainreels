@@ -1,0 +1,7 @@
+node_modules/
+output/
+.private/
+public/*
+!public/commons/
+public/commons/*
+!public/commons/train-*.jpg
