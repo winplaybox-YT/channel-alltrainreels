@@ -1,0 +1,218 @@
+{
+  "train-bhp": {
+    "file": "File:BHPB Iron Ore 4344 + 5649.JPG",
+    "src": "commons/train-bhp.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BHPB_Iron_Ore_4344_%2B_5649.JPG",
+    "author": "Bahnfrend",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "representative": false
+  },
+  "train-bullet": {
+    "file": "File:Series-E5-U15 Yamabiko-50.jpg",
+    "src": "commons/train-bullet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Series-E5-U15_Yamabiko-50.jpg",
+    "author": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-chenab": {
+    "file": "File:View of Kauri side, Chenab Bridge in 2013 - 7770b (9288239078).jpg",
+    "src": "commons/train-chenab.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Kauri_side,_Chenab_Bridge_in_2013_-_7770b_(9288239078).jpg",
+    "author": "bhisham pratap padha from Jammu, India",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "representative": false
+  },
+  "train-china": {
+    "file": "File:动车组 CRH (China Railway High-speed-train ) - panoramio.jpg",
+    "src": "commons/train-china.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%8A%A8%E8%BD%A6%E7%BB%84_CRH_(China_Railway_High-speed-train_)_-_panoramio.jpg",
+    "author": "wanghongliu",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "representative": false
+  },
+  "train-darjeeling": {
+    "file": "File:Darjeeling Himalayan Railway,toy train (8).jpg",
+    "src": "commons/train-darjeeling.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Darjeeling_Himalayan_Railway,toy_train_(8).jpg",
+    "author": "Syed Sajidul Islam",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-eiffel": {
+    "file": "File:Tour Eiffel Wikimedia Commons.jpg",
+    "src": "commons/train-eiffel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
+    "author": "Benh LIEU SONG",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "representative": false
+  },
+  "train-electric": {
+    "file": "File:Vadodra based WAP-7 leading Golden Temple Mail.jpg",
+    "src": "commons/train-electric.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vadodra_based_WAP-7_leading_Golden_Temple_Mail.jpg",
+    "author": "Ravi Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-fuxing": {
+    "file": "File:CR400BF-3009 at Suzhou-20181022.jpg",
+    "src": "commons/train-fuxing.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CR400BF-3009_at_Suzhou-20181022.jpg",
+    "author": "Shwangtianyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-gorakhpur": {
+    "file": "File:Gorakhpur Railway station.jpeg",
+    "src": "commons/train-gorakhpur.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gorakhpur_Railway_station.jpeg",
+    "author": "Sidheeq",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "representative": false
+  },
+  "train-gotthard": {
+    "file": "File:SBB - Gotthard Base Tunnel GBT (29814272146).jpg",
+    "src": "commons/train-gotthard.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SBB_-_Gotthard_Base_Tunnel_GBT_(29814272146).jpg",
+    "author": "Kecko",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "representative": false
+  },
+  "train-hubballi": {
+    "file": "File:Main Platform of Hubli Railway Station from the overbridge - panoramio.jpg",
+    "src": "commons/train-hubballi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_Platform_of_Hubli_Railway_Station_from_the_overbridge_-_panoramio.jpg",
+    "author": "Deepak Patil",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "representative": false
+  },
+  "train-india": {
+    "file": "File:Indian Railways Train in 2025.jpg",
+    "src": "commons/train-india.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Indian_Railways_Train_in_2025.jpg",
+    "author": "Ash7876",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "representative": false
+  },
+  "train-kalkashimla": {
+    "file": "File:Train at Summer Hill railway station on the Kalka–Shimla Railway,1.jpg",
+    "src": "commons/train-kalkashimla.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Train_at_Summer_Hill_railway_station_on_the_Kalka%E2%80%93Shimla_Railway,1.jpg",
+    "author": "Rajani Gairshail",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-maglev": {
+    "file": "File:JR Central SCMaglev L0 Series Shinkansen 201408081002.jpg",
+    "src": "commons/train-maglev.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JR_Central_SCMaglev_L0_Series_Shinkansen_201408081002.jpg",
+    "author": "Hisagi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-rajdhani": {
+    "file": "File:12952 Mumbai Rajdhani Express with a WAP 7 engine at New Delhi.jpg",
+    "src": "commons/train-rajdhani.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:12952_Mumbai_Rajdhani_Express_with_a_WAP_7_engine_at_New_Delhi.jpg",
+    "author": "Superfast1111",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "representative": false
+  },
+  "train-seikan": {
+    "file": "File:Seikan Tunnel entrance - dual-gauge track.jpg",
+    "src": "commons/train-seikan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seikan_Tunnel_entrance_-_dual-gauge_track.jpg",
+    "author": "Bmazerolles",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-shatabdi": {
+    "file": "File:Chennai Central–Mysuru Shatabdi Express passing Mandya 04.jpg",
+    "src": "commons/train-shatabdi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chennai_Central%E2%80%93Mysuru_Shatabdi_Express_passing_Mandya_04.jpg",
+    "author": "Vijethnbharadwaj",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-shinkansen": {
+    "file": "File:Series-N700S-J2.jpg",
+    "src": "commons/train-shinkansen.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg",
+    "author": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-steam": {
+    "file": "File:Side Locomotive NBL 22782 Mysore Apr22 A7C 01895.jpg",
+    "src": "commons/train-steam.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Side_Locomotive_NBL_22782_Mysore_Apr22_A7C_01895.jpg",
+    "author": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-supervasuki": {
+    "file": "File:Freight train in Ghaziabad, India.jpg",
+    "src": "commons/train-supervasuki.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Freight_train_in_Ghaziabad,_India.jpg",
+    "author": "Ravi Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": true
+  },
+  "train-tgv": {
+    "file": "File:SNCF TGV Duplex Viaduc de Cize - Bolozon.jpg",
+    "src": "commons/train-tgv.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SNCF_TGV_Duplex_Viaduc_de_Cize_-_Bolozon.jpg",
+    "author": "Kabelleger / David Gubler (http://www.bahnbilder.ch)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "representative": false
+  },
+  "train-transsiberian": {
+    "file": "File:Trans-Siberia035.jpg",
+    "src": "commons/train-transsiberian.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Trans-Siberia035.jpg",
+    "author": "Smiley.toerist",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "representative": false
+  },
+  "train-vandebharat": {
+    "file": "File:Vande Bharat Express train.jpg",
+    "src": "commons/train-vandebharat.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vande_Bharat_Express_train.jpg",
+    "author": "Ravi Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  },
+  "train-vivek": {
+    "file": "File:Vivek Superfast Express.jpg",
+    "src": "commons/train-vivek.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vivek_Superfast_Express.jpg",
+    "author": "VIGNESHWARAN PONNUSAMY",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "representative": false
+  }
+}

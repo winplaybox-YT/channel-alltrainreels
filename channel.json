@@ -1,0 +1,14 @@
+{
+  "id": "alltrainreels",
+  "name": "AllTrainReels",
+  "youtubeHandle": "@AllTrainReels",
+  "composition": "EpicBharatSaga",
+  "startDate": "2026-11-18",
+  "slots": ["18:45"],
+  "autoPublish": false,
+  "narrated": true,
+  "fitScenesToVoice": true,
+  "youtubeTokenSecret": "YT_TOKEN_ALLTRAINREELS",
+  "metaSecretPrefix": "META_ALLTRAINREELS",
+  "pinterestSecretPrefix": "PINTEREST_ALLTRAINREELS"
+}
