@@ -1,4 +1,21 @@
 {
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "liveSha": "e6d70e27df40fb98cee6d5f266030c1a1c4d1bfc",
+    "pass": false,
+    "posts": [
+      {
+        "differs": [
+          "Command failed: ./scripts/golden.sh 14"
+        ],
+        "n": 14,
+        "pass": false,
+        "slot": 0,
+        "ssim": []
+      }
+    ],
+    "ranOn": "2026-12-28"
+  },
   "2026-12-28": {
     "date": "2026-12-28",
     "liveSha": "e6d70e27df40fb98cee6d5f266030c1a1c4d1bfc",
