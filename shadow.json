@@ -66,5 +66,22 @@
       }
     ],
     "ranOn": "2026-12-31"
+  },
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "liveSha": "e6d70e27df40fb98cee6d5f266030c1a1c4d1bfc",
+    "pass": false,
+    "posts": [
+      {
+        "differs": [
+          "Train Battle #45 is not written yet in content/alltrainreels/battles.ts"
+        ],
+        "n": 45,
+        "pass": false,
+        "slot": 0,
+        "ssim": []
+      }
+    ],
+    "ranOn": "2027-01-01"
   }
 }
